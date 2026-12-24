@@ -120,7 +120,7 @@ export function PhotoMemoriesSection({
                     src={photo.src}
                     alt={photo.title}
                     referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-full object-contain"
                   />
                 </div>
                 <p className="font-script text-3xl text-[#7a2c66] leading-none mb-1.5">
@@ -181,13 +181,8 @@ export function PhotoMemoriesSection({
                         src={photo.src}
                         alt={photo.title}
                         referrerPolicy="no-referrer"
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-contain"
                       />
-                      <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/45 to-transparent px-3 py-2.5 text-left block">
-                        <span className="font-script text-xl text-[#fde7b6] block leading-tight">
-                          {photo.caption}
-                        </span>
-                      </span>
                     </button>
                   );
                 })}
@@ -228,27 +223,27 @@ export function PhotoMemoriesSection({
             transition={{ duration: 0.4 }}
             className="surface-velvet rounded-3xl p-4 sm:p-6 max-w-4xl mx-auto"
           >
-            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-[#120b26]">
+            <div className="aspect-[16/10] w-full overflow-hidden rounded-2xl bg-[#120b26]">
               <img
                 src={currentSlide.src}
                 alt={currentSlide.title}
                 referrerPolicy="no-referrer"
-                className="w-full h-full object-cover transition-all duration-700"
+                className="w-full h-full object-contain"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0d061c]/92 via-[#0d061c]/55 to-transparent p-3 sm:p-6 md:p-8">
-                <p className="font-cinzel text-[11px] tracking-[0.22em] text-[#f3d28f] mb-1">
-                  {currentSlide.dateLabel} · {currentSlide.location}
-                </p>
-                <h3 className="font-display text-2xl sm:text-3xl font-semibold text-white mb-1.5">
-                  {currentSlide.title}
-                </h3>
-                <p className="font-script text-2xl sm:text-3xl text-[#fbcfe8] mb-2">
-                  {currentSlide.caption}
-                </p>
-                <p className="hidden sm:block font-body text-sm text-[#e8daf5]/88 max-w-2xl leading-relaxed">
-                  {currentSlide.story}
-                </p>
-              </div>
+            </div>
+            <div className="px-3 pt-4 sm:px-6 sm:pt-6 md:px-8">
+              <p className="font-cinzel text-[11px] tracking-[0.22em] text-[#f3d28f] mb-1">
+                {currentSlide.dateLabel} · {currentSlide.location}
+              </p>
+              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-white mb-1.5">
+                {currentSlide.title}
+              </h3>
+              <p className="font-script text-2xl sm:text-3xl text-[#fbcfe8] mb-2">
+                {currentSlide.caption}
+              </p>
+              <p className="hidden sm:block font-body text-sm text-[#e8daf5]/88 max-w-2xl leading-relaxed">
+                {currentSlide.story}
+              </p>
             </div>
 
             <div className="mt-5 flex flex-wrap items-center justify-between gap-4 px-2">
@@ -317,7 +312,7 @@ export function PhotoMemoriesSection({
                     src={photo.src}
                     alt={photo.title}
                     referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-full object-contain"
                   />
                 </div>
                 <div className="p-5">
@@ -369,7 +364,7 @@ export function PhotoMemoriesSection({
                   src={selectedPhoto.src}
                   alt={selectedPhoto.title}
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
               </div>
               <div className="p-6 sm:p-8">

@@ -43,7 +43,7 @@ export function HiddenSurpriseModal({ open, onClose }: HiddenSurpriseModalProps)
                 src={BIRTHDAY_CONFIG.hiddenSurprise.imageSrc}
                 alt={BIRTHDAY_CONFIG.hiddenSurprise.caption}
                 referrerPolicy="no-referrer"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain"
               />
             </div>
 

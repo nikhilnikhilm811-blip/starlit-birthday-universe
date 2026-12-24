@@ -163,7 +163,7 @@ export function CardStage({ onOpenCard, onContinue, reducedMotion }: CardStagePr
                   src={BIRTHDAY_CONFIG.memories[0].src}
                   alt={BIRTHDAY_CONFIG.memories[0].title}
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
               </div>
               <p className="font-script text-4xl text-[#7c2d68] mb-2">

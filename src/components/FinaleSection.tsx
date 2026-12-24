@@ -45,7 +45,7 @@ export function FinaleSection({
               src={photo.src}
               alt={photo.title}
               referrerPolicy="no-referrer"
-              className="w-full aspect-[4/3] object-cover rounded-sm"
+              className="w-full aspect-[4/3] object-contain rounded-sm"
             />
           </div>
         ))}
