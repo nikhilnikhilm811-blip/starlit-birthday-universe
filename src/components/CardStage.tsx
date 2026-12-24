@@ -74,18 +74,26 @@ export function CardStage({ onOpenCard, onContinue, reducedMotion }: CardStagePr
 
           {/* Mobile Open Message Card (replaces side-by-side spread on narrow screens) */}
           <div
-            className={`sm:hidden absolute inset-0 rounded-2xl bg-[#fff8f2] text-[#2a1736] shadow-[0_28px_70px_rgba(6,2,18,0.65)] border border-[#e7c587]/65 p-6 flex flex-col justify-between overflow-hidden transition-opacity duration-500 ${
+            className={`sm:hidden absolute inset-0 rounded-2xl bg-[#fff8f2] text-[#2a1736] shadow-[0_28px_70px_rgba(6,2,18,0.65)] border border-[#e7c587]/65 p-4 flex flex-col justify-between overflow-y-auto transition-opacity duration-500 ${
               isOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
             }`}
           >
             <div>
+              <div className="w-full h-[150px] mb-3 rounded-xl overflow-hidden border-4 border-white bg-[#f7eefc] shadow-[0_10px_24px_rgba(62,28,82,0.18)]">
+                <img
+                  src={BIRTHDAY_CONFIG.memories[0].src}
+                  alt={BIRTHDAY_CONFIG.memories[0].title}
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-contain"
+                />
+              </div>
               <p className="font-cinzel text-[10px] tracking-[0.22em] text-[#9f6e2d] mb-2">
                 {BIRTHDAY_CONFIG.birthday.displayDate}
               </p>
-              <h3 className="font-script text-[34px] text-[#7c2d68] leading-[1.06] mb-3">
+              <h3 className="font-script text-[30px] text-[#7c2d68] leading-[1.06] mb-2">
                 {BIRTHDAY_CONFIG.cardInsideGreeting}
               </h3>
-              <p className="font-body text-[13.5px] leading-[1.62] text-[#3a2448]">
+              <p className="font-body text-[12.5px] leading-[1.48] text-[#3a2448]">
                 {BIRTHDAY_CONFIG.cardInsideBody}
               </p>
             </div>
