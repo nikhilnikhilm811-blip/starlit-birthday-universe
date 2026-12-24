@@ -1,0 +1,6 @@
+{
+  "name": "Starlit Birthday Universe",
+  "description": "A cinematic 3D animated birthday surprise universe celebrating an unforgettable friendship with interactive cards, 3D cake, photo memories, gift box, quiz, wishes, and finale fireworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
